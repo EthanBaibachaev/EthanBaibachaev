@@ -58,3 +58,11 @@ My journey in computer science has led me to develop a passion for cybersecurity
 - Installed Wireshark on Ubuntu
 - Utilized Wireshark to analyze HTTP/S and RDP traffic.
 - Configured groups and performed basic administrative tasks with Microsoft Active Directory.
+
+## About Me
+I'm a detail-oriented professional with a background in health sciences and developing expertise in both biotech analysis and cybersecurity. I apply strong analytical and research skills to solve complex problems, whether interpreting health data or identifying security risks.
+
+In biotech, my academic work focused on public health and vision science, with experience in data analysis, literature review, and reporting findings. In cybersecurity, I have hands-on experience in identifying threats, performing risk assessments, and implementing security controls aligned with frameworks like NIST. I'm proficient in Linux command line, SQL, and Python, with additional experience in threat modeling, vulnerability analysis, and incident response.
+
+I’m seeking analyst roles where I can contribute to data-driven decision-making and support secure, compliant operations in either the biotech or cybersecurity field.
+
