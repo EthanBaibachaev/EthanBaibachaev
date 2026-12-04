@@ -64,7 +64,7 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 </div>
 
 ## Key Projects
-- Deployed a Windows Server 2025 lab with Active Directory, DNS, DHCP, Group Policy, Hyper-V, WSUS, Storage Spaces, and iSCSI.
+- Deployed Windows Server 2025 with Active Directory, DNS, DHCP, Group Policy, Hyper-V, WSUS, Storage Spaces, and iSCSI.
 - Administered a Microsoft 365 tenant, including user identities, licensing, groups, and organizational settings.
 - Automated Microsoft 365 user provisioning and licence management with PowerShell and Microsoft Graph.
 - Configured Microsoft Defender for Office 365, message encryption, audit logging, and alert policies.
