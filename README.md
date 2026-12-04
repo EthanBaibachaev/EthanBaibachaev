@@ -69,15 +69,14 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 </div>
 
 ## Key Projects
-- Deployed a Windows Server 2025 environment with Active Directory, DNS, DHCP, Group Policy, Hyper-V, WSUS, Storage Spaces, and iSCSI.
-- Administered a Microsoft 365 tenant and automated user provisioning and licence management using PowerShell and Microsoft Graph.
-- Deployed Azure Sentinel with data connectors, KQL queries, detection logic, and alerting workflows.
-- Configuring and updating Microsoft Defender
-- Enabling and configuring Microsoft Firewall
-- Utilized tcpdump to capture and analyzed TCP traffic.
-- Installed Wireshark on Ubuntu
-- Utilized Wireshark to analyze HTTP/S and RDP traffic.
-- Configured groups and performed basic administrative tasks with Microsoft Active Directory.
+- Deployed a Windows Server 2025 lab with Active Directory, DNS, DHCP, Group Policy, Hyper-V, WSUS, Storage Spaces, and iSCSI.
+- Administered a Microsoft 365 tenant, including user identities, licensing, groups, and organizational settings.
+- Automated Microsoft 365 user provisioning and licence management with PowerShell and Microsoft Graph.
+- Configured Microsoft Defender for Office 365, message encryption, audit logging, and alert policies.
+- Built an Azure Sentinel lab with data connectors, KQL queries, detection logic, and alerting workflows.
+- Ran authenticated Qualys VMDR vulnerability assessments and documented remediation priorities using CVSS ratings.
+- Captured and analyzed network traffic with Wireshark and tcpdump to investigate TCP, HTTP/S, and RDP activity.
+- Configured Microsoft Defender, Microsoft Firewall, and Active Directory groups in guided security labs.
 
 ## About Me
 I'm a detail-oriented professional with a background in health sciences and developing expertise in cloud computing, systems administration, and cybersecurity. I apply strong analytical and research skills to solve complex problems, whether troubleshooting infrastructure issues or identifying security risks.
