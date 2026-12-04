@@ -1,7 +1,7 @@
 # Hello, I'm Ethan Baibachaev
 <a href="https://linkedin.com/in/ethanbaibachaev/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a Cloud Computing Technologies student at George Brown Polytechnic with a strong interest in technology, cloud infrastructure, and cybersecurity, and a dedication to solving complex problems.
+I am a Cloud Computing Technologies (T465) student at George Brown Polytechnic with a strong interest in technology, cloud infrastructure, and cybersecurity, and a dedication to solving complex problems.
 
 ## Objective
 
