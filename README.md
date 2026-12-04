@@ -13,10 +13,8 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 |-----------------------------------------------|----------------------------|
 | Windows Server, Active Directory, DNS, DHCP & Group Policy | Windows Server Enterprise Infrastructure Project |
 | Microsoft 365 Administration & PowerShell Automation | Microsoft 365 Administration Project |
-| Azure Sentinel & KQL                          | Azure Sentinel SIEM Lab |
-| Microsoft Windows Defender & Firewall          | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
-| Network Traffic Analysis with TCPdump & WireShark | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
-| Vulnerability Management & Detection Response     | Qualys VMDR Lab |
+| Microsoft Defender Antivirus & Windows Firewall          | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
+| Network Traffic Analysis with tcpdump & Wireshark | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
 | Microsoft Active Directory                  | HTB Academy |
 
 ## Tools
@@ -56,9 +54,6 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 
 ### Security & Monitoring
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Qualys_VMDR-007ACC?&style=for-the-badge&logo=qualys&logoColor=white" />
-    <img src="https://img.shields.io/badge/-KQL-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Microsoft_Defender-00A4EF?&style=for-the-badge&logo=microsoft&logoColor=white" />
 </div>
 
@@ -73,14 +68,12 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 - Administered a Microsoft 365 tenant, including user identities, licensing, groups, and organizational settings.
 - Automated Microsoft 365 user provisioning and licence management with PowerShell and Microsoft Graph.
 - Configured Microsoft Defender for Office 365, message encryption, audit logging, and alert policies.
-- Built an Azure Sentinel lab with data connectors, KQL queries, detection logic, and alerting workflows.
-- Ran authenticated Qualys VMDR vulnerability assessments and documented remediation priorities using CVSS ratings.
 - Captured and analyzed network traffic with Wireshark and tcpdump to investigate TCP, HTTP/S, and RDP activity.
 - Configured Microsoft Defender, Microsoft Firewall, and Active Directory groups in guided security labs.
 
 ## About Me
 I'm a detail-oriented professional with a background in health sciences and developing expertise in cloud computing, systems administration, and cybersecurity. I apply strong analytical and research skills to solve complex problems, whether troubleshooting infrastructure issues or identifying security risks.
 
-My academic background in health sciences strengthened my experience in data analysis, literature review, and reporting findings. In cloud and cybersecurity, I have hands-on experience supporting Windows Server, Microsoft 365, Azure, and Linux environments, identifying threats, performing risk assessments, and implementing security controls aligned with frameworks like NIST. I'm proficient in Linux command line, SQL, and Python, with additional experience in threat modeling, vulnerability analysis, and incident response.
+My academic background in health sciences strengthened my experience in data analysis, literature review, and reporting findings. In cloud and cybersecurity, I have hands-on experience supporting Windows Server, Microsoft 365, and Linux environments, with Azure and AWS coursework coming next semester. I'm proficient in Linux command line, SQL, and Python, with additional experience in security controls, documentation, and technical troubleshooting.
 
 I’m seeking co-op roles where I can contribute to reliable cloud operations, secure systems, and well-documented technical support.
