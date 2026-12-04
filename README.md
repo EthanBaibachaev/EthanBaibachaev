@@ -1,20 +1,23 @@
 # Hello, I'm Ethan Baibachaev
 <a href="https://linkedin.com/in/ethanbaibachaev/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a recent graduate with a profound interest in technology, eager to protect and secure networks, and a dedication to solving complex problems.
+I am a Cloud Computing Technologies student at George Brown Polytechnic with a strong interest in technology, cloud infrastructure, and cybersecurity, and a dedication to solving complex problems.
 
 ## Objective
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 in cloud infrastructure, systems administration, IT support, or security-focused IT roles.
 
 ## Skills
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
+| Windows Server, Active Directory, DNS, DHCP & Group Policy | Windows Server Enterprise Infrastructure Project |
+| Microsoft 365 Administration & PowerShell Automation | Microsoft 365 Administration Project |
+| Azure Sentinel & KQL                          | Azure Sentinel SIEM Lab |
 | Microsoft Windows Defender & Firewall          | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
 | Network Traffic Analysis with TCPdump & WireShark | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
-| Vulnerability Management & Dectection Response     | QualysGuard|
-| Microsoft Active Directory                  | HTB Academy|
+| Vulnerability Management & Detection Response     | Qualys VMDR Lab |
+| Microsoft Active Directory                  | HTB Academy |
 
 ## Tools
 
@@ -38,7 +41,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
     <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
 
-### Operation Systems & Programming Language
+### Operating Systems & Programming Language
 <div>
     <img src="https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=Python&logoColor=white" />
     <img src="https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logo=Linux&logoColor=black" />
@@ -48,10 +51,12 @@ My journey in computer science has led me to develop a passion for cybersecurity
 <div>
 <img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
 <img src="https://img.shields.io/badge/-Google%20Cybersecurity%20Certification-4285F4?&style=for-the-badge&logo=Google&logoColor=white" />
-<img src="https://img.shields.io/badge/-Qualys%20Vulnerability%20Management%20and%20Detection%20Response-007ACC?&style=for-the-badge&logo=Qualys&logoColor=white" />
 </div>
 
 ## Key Projects
+- Deployed a Windows Server 2025 environment with Active Directory, DNS, DHCP, Group Policy, Hyper-V, WSUS, Storage Spaces, and iSCSI.
+- Administered a Microsoft 365 tenant and automated user provisioning and licence management using PowerShell and Microsoft Graph.
+- Deployed Azure Sentinel with data connectors, KQL queries, detection logic, and alerting workflows.
 - Configuring and updating Microsoft Defender
 - Enabling and configuring Microsoft Firewall
 - Utilized tcpdump to capture and analyzed TCP traffic.
@@ -60,9 +65,8 @@ My journey in computer science has led me to develop a passion for cybersecurity
 - Configured groups and performed basic administrative tasks with Microsoft Active Directory.
 
 ## About Me
-I'm a detail-oriented professional with a background in health sciences and developing expertise in both biotech analysis and cybersecurity. I apply strong analytical and research skills to solve complex problems, whether interpreting health data or identifying security risks.
+I'm a detail-oriented professional with a background in health sciences and developing expertise in cloud computing, systems administration, and cybersecurity. I apply strong analytical and research skills to solve complex problems, whether troubleshooting infrastructure issues or identifying security risks.
 
-In biotech, my academic work focused on public health and vision science, with experience in data analysis, literature review, and reporting findings. In cybersecurity, I have hands-on experience in identifying threats, performing risk assessments, and implementing security controls aligned with frameworks like NIST. I'm proficient in Linux command line, SQL, and Python, with additional experience in threat modeling, vulnerability analysis, and incident response.
+My academic background in health sciences strengthened my experience in data analysis, literature review, and reporting findings. In cloud and cybersecurity, I have hands-on experience supporting Windows Server, Microsoft 365, Azure, and Linux environments, identifying threats, performing risk assessments, and implementing security controls aligned with frameworks like NIST. I'm proficient in Linux command line, SQL, and Python, with additional experience in threat modeling, vulnerability analysis, and incident response.
 
-I’m seeking analyst roles where I can contribute to data-driven decision-making and support secure, compliant operations in either the biotech or cybersecurity field.
-
+I’m seeking co-op roles where I can contribute to reliable cloud operations, secure systems, and well-documented technical support.
