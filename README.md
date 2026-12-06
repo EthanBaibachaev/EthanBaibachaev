@@ -9,13 +9,15 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 
 ## Skills
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| Windows Server, Active Directory, DNS, DHCP & Group Policy | Windows Server Enterprise Infrastructure Project |
-| Microsoft 365 Administration & PowerShell Automation | Microsoft 365 Administration Project |
-| Microsoft Defender Antivirus & Windows Firewall          | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
-| Network Traffic Analysis with tcpdump & Wireshark | <a href="https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md">Guided Lab</a>|
-| Microsoft Active Directory                  | HTB Academy |
+| Skill                                                              | Associated Project                                                                                                                  |
+| ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Windows Server, Active Directory, DNS, DHCP & Group Policy         | [Windows Server Enterprise Infrastructure Project](https://github.com/EthanBaibachaev/windows-server-enterprise-infrastructure-project) |
+| Microsoft 365 Administration & PowerShell                          | [Microsoft 365 Administration Project](https://github.com/EthanBaibachaev/Microsoft-365-Administration-Project)                     |
+| Linux Command Line, Bash Scripting, User & Permission Management   | [Linux Systems Administration Project](https://github.com/EthanBaibachaev/linux-systems-administration-project)                     |
+| Windows 11 Administration, Storage Spaces & NTFS/SMB Permissions   | [Windows 11 Endpoint Administration Project](https://github.com/EthanBaibachaev/windows-11-endpoint-administration-project)         |
+| Network Fundamentals (DHCP, NAT, DNS, HTTP) with Packet Tracer     | [Packet Tracer Networking Projects](https://github.com/EthanBaibachaev/packet-tracer-networking-projects)                           |
+| Microsoft Defender Antivirus & Windows Firewall                    | [Guided Lab](https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md)                                                     |
+| Network Traffic Analysis with tcpdump & Wireshark                  | [Guided Lab](https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md)                                                     |
 
 ## Tools
 
