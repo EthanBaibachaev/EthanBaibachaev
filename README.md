@@ -99,7 +99,7 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 
 I'm a detail-oriented professional with a background in health sciences and developing expertise in cloud computing, systems administration, and cybersecurity. I apply strong analytical and research skills to solve complex problems, whether troubleshooting infrastructure issues or identifying security risks.
 
-My academic background in health sciences strengthened my experience in data analysis, literature review, and reporting findings. In cloud and cybersecurity, I have hands-on project experience administering Windows Server, Microsoft 365, Linux, and Windows 11 systems, with Azure and AWS coursework coming next semester. I'm comfortable with the Linux command line and Bash scripting, with additional experience in security controls, documentation, and technical troubleshooting.
+My academic background in health sciences strengthened my experience in data analysis, literature review, and reporting findings. In cloud and cybersecurity, I have hands-on project experience administering Windows Server, Microsoft 365, Linux, and Windows 11 systems, with Azure and AWS coursework coming next semester. I'm comfortable with the Linux command line, Bash scripting, and Python, with additional experience in security controls, documentation, and technical troubleshooting.
 
 I'm seeking co-op roles where I can contribute to reliable cloud operations, secure systems, and well-documented technical support.
 
