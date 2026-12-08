@@ -48,8 +48,8 @@ I am seeking a Summer 2027 co-op opportunity from May to the end of August 2027 
 | Linux Command Line, Bash Scripting, User & Permission Management | [Linux Systems Administration Project](https://github.com/EthanBaibachaev/linux-systems-administration-project) |
 | Windows 11 Administration, Storage Spaces & NTFS/SMB Permissions | [Windows 11 Endpoint Administration Project](https://github.com/EthanBaibachaev/windows-11-endpoint-administration-project) |
 | Network Fundamentals (DHCP, NAT, DNS, HTTP) with Packet Tracer | [Packet Tracer Networking Projects](https://github.com/EthanBaibachaev/packet-tracer-networking-projects) |
-| Microsoft Defender Antivirus & Windows Firewall | [Guided Lab](https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md) |
-| Network Traffic Analysis with tcpdump & Wireshark | [Guided Lab](https://github.com/EthanBaibachaev/Guided-Lab/blob/main/README.md) |
+| Microsoft Defender Antivirus & Windows Firewall | [Security Operations Lab](https://github.com/EthanBaibachaev/security-operations-labs/blob/main/README.md) |
+| Network Traffic Analysis with tcpdump & Wireshark | [Security Operations Lab](https://github.com/EthanBaibachaev/security-operations-labs/blob/main/README.md) |
 
 ---
 
